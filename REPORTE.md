@@ -82,3 +82,11 @@ Plano técnico, fachada y vista aérea entregados en el repo. No queda nada pend
 2 locales, 5 departamentos y 1 cajón de 5.50 × 2.70 m. Planos, fachada, vista aérea y tabla de cumplimiento en [`orden-2-8x20/REPORTE.md`](orden-2-8x20/REPORTE.md).
 
 **Ojo:** los espacios cumplen sus mínimos, pero el Art. 159 pide de 6 a 7 cajones y solo cabe 1. Hay que consultarlo con Desarrollo Urbano antes de tramitar.
+
+---
+
+# Orden 3 — Tres terrenos en esquina, 24.00 × 20.00 — 2026-12-31 — ENTREGADO
+
+4 locales (3 al frente de 7.80, 7.80 y 7.75 m, y 1 lateral de 3.20 m), 10 departamentos y 10 cajones. Los accesos no quitan nada de los 24 m del frente. Planos, vistas y tabla en [`orden-3-esquina-24x20/REPORTE.md`](orden-3-esquina-24x20/REPORTE.md).
+
+**Ojo:** los 10 deptos van en planta alta, porque la planta baja de atrás la ocupan los cajones. Faltan 6 cajones que el Art. 159 pide por los locales y empleados. Zonificación y ochavo de la esquina hay que consultarlos antes de tramitar.
