@@ -50,4 +50,27 @@ Fachada, de izquierda a derecha vista desde la calle, en metros desde la esquina
 - Alturas propuestas: 2.80 m de piso a piso, 5.60 m a la azotea, más pretil de 0.90 m = 6.50 m.
 - Vista aérea, desde la calle: casa 0–8.50, patio 8.50–12.00, deptos 12.00–18.60, patios de servicio 18.60–20.00.
 
-**Pendiente:** vista de fachada y vista aérea (GEMINI).
+## Orden 1 — Vistas (GEMINI, corrido por Tutu con `agy`) — 2026-12-30 — ENTREGADO
+
+| Archivo en `vistas/` | Contenido |
+|---|---|
+| `fachada.jpg` | Fachada a la calle, frontal (1344 × 756) |
+| `aerea.jpg` | Vista aérea del conjunto (1152 × 864) |
+| `guia-fachada.png`, `guia-aerea.png` | Guías geométricas a escala, con las medidas del plano |
+| `guias.mjs` | Genera las guías |
+
+**Cómo se hizo:** Tutu sacó del plano dos guías a escala y Gemini (Helium High, en segundo plano, con salida a archivo) les puso materiales y luz.
+
+**Revisión contra el plano:** se encimaron las líneas de la guía sobre cada imagen y se compararon a la vista.
+
+- Fachada: coinciden los 10.00 m de frente, las 3 puertas, las 2 vitrinas, las 2 ventanas de planta alta, el portón de 1.20 m y la altura de 6.50 m. Se rechazaron 3 versiones: encogían el edificio del fondo o techaban el pasillo.
+- Aérea: coinciden los dos edificios, patio, escalera, puente, galería, pasillo, bardas, patio de servicio y todos los huecos visibles.
+- Diferencias menores: unos centímetros en marcos y remate de la barda. El follaje del árbol es decorativo. **Para construir mandan las cotas del plano, no los renders.**
+
+El plano no fijaba las alturas de puertas (2.10), portón (2.40), bardas (2.60) ni ventanas; son propuesta. Los materiales también.
+
+**Peticiones a Gemini:** 5 imágenes generadas (4 de fachada, 1 aérea).
+
+## Estado de la Orden 1: COMPLETA
+
+Plano técnico, fachada y vista aérea entregados en el repo. No queda nada pendiente de esta orden.
