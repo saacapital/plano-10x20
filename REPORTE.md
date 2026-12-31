@@ -74,3 +74,11 @@ El plano no fijaba las alturas de puertas (2.10), portón (2.40), bardas (2.60) 
 ## Estado de la Orden 1: COMPLETA
 
 Plano técnico, fachada y vista aérea entregados en el repo. No queda nada pendiente de esta orden.
+
+---
+
+# Orden 2 — Terreno 8.00 × 20.00 — 2026-12-31 — ENTREGADO
+
+2 locales, 5 departamentos y 1 cajón de 5.50 × 2.70 m. Planos, fachada, vista aérea y tabla de cumplimiento en [`orden-2-8x20/REPORTE.md`](orden-2-8x20/REPORTE.md).
+
+**Ojo:** los espacios cumplen sus mínimos, pero el Art. 159 pide de 6 a 7 cajones y solo cabe 1. Hay que consultarlo con Desarrollo Urbano antes de tramitar.
